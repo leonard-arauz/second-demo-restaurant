@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Restaurant</div>
+            <button class="hamburger" aria-label="Menú">
+                <span></span><span></span><span></span><span></span>
+            </button>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="menu.html">Menu</a>
+                <a href="bebidas.html">Bebidas</a>
+                <a href="about.html">Nosotros</a>
+                <a href="contact.html">Contactenos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="reservas">
+            <div class="reservas-container">
+                <form class="formulario-reserva">
+                    <label for="nombre-persona">Nombre</label>
+                    <input type="text" placeholder="Nombre" required id="nombre-persona">
+                    <label for="email">Correo electronico</label>
+                    <input type="email" placeholder="ejemplo@gmail.com" required id="email">
+                    <label for="fecha">Fecha</label>
+                    <input type="date" required id="fecha">
+                    <label for="hora">Hora</label>
+                    <input type="time" required id="hora">
+                    <label for="number-personas">Numero de personas</label>
+                    <input type="number" required placeholder="Cantidad de personas" min="1" max="10">
+                    <button type="submit">Reservar</button>
+                </form>
+                <p class="info-reserva">Las reservas tienen una tolerancia maxima de 20 minutos
+                    despues de la hora seleccionada
+                </p>
+            </div>
+        </section>
+        <section class="introduccion">
+            <div class="introduccion-container">
+                <p>¿Y si pudiéramos fusionar la armonía de la cocina japonesa con los sabores vibrantes del caribe?
+
+                    En este cruce de caminos culinarios nace una combinación única de culturas que define nuestra esencia. Nos hemos convertido en la expresión viva de la alquimia de sabores que resulta en una experiencia auténticamente MARAVILLOSA.
+
+                    Te invitamos a disfrutar de un viaje a un lugar
+                </p>
+                <p>Nos acompanas?</p>
+            </div>
+        </section>
+
+        <section class="promociones">
+            <h2>Promociones</h2>
+            <div class="promociones-container">
+                <div class="promocion">
+                <img src="images/promocion-lunes-test.jpg" alt="Oferta 1">
+                </div>
+                <div class="promocion">
+                <img src="images/promocion-martes-test.jpg" alt="Oferta 2">
+                </div>
+                <div class="promocion">
+                <img src="images/promocion-miercoles-test.jpg" alt="Oferta 3">
+                </div>
+            </div>
+        </section>
+        <section class="servicios">
+            <h2>Que ofrecemos?</h2>
+            <div class="contenedor-servicios">
+                <div class="card-servicio">
+                    <h3>🍽 Ingredientes frescos</h3>
+                    <p>
+                        Seleccionamos ingredientes de calidad
+                        para garantizar sabor y frescura
+                        en cada plato.
+                    </p>
+                </div>
+                <div class="card-servicio">
+                    <h3>🚚 Delivery rápido</h3>
+                    <p>
+                        Disfruta de tus comidas favoritas
+                        desde la comodidad de tu hogar.
+                    </p>
+                </div>
+                <div class="card-servicio">
+                    <h3>👨‍🍳 Cocina artesanal</h3>
+                    <p>
+                        Cada receta es preparada con atención
+                        al detalle y pasión por la gastronomía.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="testimonios">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <div class="testimonios-container">
+                <div class="slider-testimonios">
+                    <div class="card-testimonio">
+                        <p>
+                            "La mejor experiencia gastronomica
+                            que hemos tenido."
+                        </p>
+                        <h4>- Maria G.</h4>
+                    </div>
+                    <div class="card-testimonio">
+                        <p>"Excelente ambiente y comida increible."</p>
+                        <h4>- Carlos R.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+    </main>
+    <footer>
+        <section class="redes-footer">
+            <div class="redes-sociales">
+                <p>Redes Sociales</p>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+            </div>
+        </section>
+        <section class="contacto-footer">
+            <div class="footer-bloque">
+                <p>Telefonos</p>
+                <a href="tel:+5076666-6666">(507)6666-6666</a>
+                <a href="tel:+5076777-7777">(507)6777-7777</a>
+            </div>
+            <div class="footer-bloque">
+                <p>Correo</p>
+                <a href="mailto:correofalso@gmail.com">correofalso@gmail.com</a>
+            </div>
+            <div class="footer-bloque">
+                <p>Horarios</p>
+                <p>Lunes a Viernes</p>
+                <p>10:00am a 10:00pm</p>
+            </div>
+        </section>
+        <section class="navegacion-footer"></section>
+
+    </footer>
+    <script>
+        const btn = document.querySelector('.hamburger');
+        const nav = document.querySelector('header nav');
+
+        btn?.addEventListener('click', () => nav.classList.toggle('open'));
+    </script>
+    
+</body>
+</html>
